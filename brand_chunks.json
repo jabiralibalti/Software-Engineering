@@ -1,0 +1,151 @@
+{
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "doc_prefix": "",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "chunks": [
+    {
+      "id": 0,
+      "text": "Software Engineering & Computer Science Knowledge Base for an AI Document Assistant (RAG) Version 1.0 | Introductory educational reference Usage Notes • This dataset is an introductory learning resource, not a substitute for course materials, official documentation, or professional advice. • Prefer retrieved passages as evidence. If the documents do not contain an answer, say that the information is unavailable rather than guessing. • For current tools, standards, and security practices, verify against up-to-date official documentation. • Suggested ingestion metadata: source_file, section, heading, chunk_id, and page_or_section. 1. Introduction to Computer Science What is Computer Science? Computer Science is the study of computation, algorithms, data, and the design of computer systems. It includes programming, data structures, operating systems, databases, networks, artificial intelligence, and software engineering. What is a computer system? A computer system combines hardware and software to accept input, process data, store information, and produce output. Hardware includes physical components such as the CPU, memory, and storage. Software includes operating systems and applications. Hardware vs. software Hardware is the physical part of a computer. Software is the set of programs and instructions that tell hardware what to do.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 1
+    },
+    {
+      "id": 1,
+      "text": "Software includes operating systems and applications. Hardware vs. software Hardware is the physical part of a computer. Software is the set of programs and instructions that tell hardware what to do. Both depend on each other: software needs hardware to run, and hardware generally needs software to perform useful tasks. What is an operating system? An operating system (OS) manages computer hardware and provides services for applications. Common responsibilities include process management, memory management, file systems, device management, and security. Examples include Windows, Linux, macOS, Android, and iOS. 2. Programming Fundamentals What is programming? Programming is the process of designing and writing instructions that a computer can execute to solve a problem or perform a task. What is an algorithm? An algorithm is a finite, ordered set of clear steps for solving a problem. A good algorithm should be correct and should use resources such as time and memory reasonably. Variables and data types A variable is a named storage location whose value can be used or changed by a program. A data type defines the kind of value and the operations allowed on it. Common types include integer, floating-point number, character, string, and Boolean. Conditional statements",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 1
+    },
+    {
+      "id": 2,
+      "text": "A data type defines the kind of value and the operations allowed on it. Common types include integer, floating-point number, character, string, and Boolean. Conditional statements Conditional statements select which instructions run based on a condition. For example, an if/else statement can choose one path when a condition is true and another path when it is false. Software Engineering & Computer Science Knowledge Base Page 1",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 1
+    },
+    {
+      "id": 3,
+      "text": "Loops Loops repeat a block of code. A for loop is commonly used when the number of repetitions is known or controlled by a counter. A while loop repeats as long as its condition remains true. Functions A function is a named, reusable block of code that performs a specific task. Functions help divide a program into smaller parts, reduce repetition, and make testing and maintenance easier. Compiler vs. interpreter A compiler translates source code into another form, often machine code or bytecode, before execution. An interpreter executes instructions through a runtime. Many modern languages use a combination of compilation and interpretation. 3. Object-Oriented Programming What is OOP? Object-Oriented Programming (OOP) organizes software around objects that combine data and related behavior. It can help model real-world concepts and structure larger programs. Class and object A class is a blueprint that defines data members and methods. An object is an instance of a class, with its own state and access to the class's behavior. Encapsulation Encapsulation groups data and methods together and controls how internal state is accessed. It helps protect an object's data from unintended changes. Inheritance Inheritance allows a class to derive properties and behavior from another class.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 2
+    },
+    {
+      "id": 4,
+      "text": "Encapsulation Encapsulation groups data and methods together and controls how internal state is accessed. It helps protect an object's data from unintended changes. Inheritance Inheritance allows a class to derive properties and behavior from another class. It can support code reuse, but deep or poorly designed inheritance hierarchies can make systems difficult to maintain. Polymorphism Polymorphism allows the same interface or operation to behave differently for different object types. For example, overridden methods can provide type-specific behavior. Abstraction Abstraction exposes the essential features of a component while hiding unnecessary implementation details. It helps users work with a clear interface without needing to understand every internal step. 4. Data Structures and Algorithms What is a data structure? A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently. Examples include arrays, linked lists, stacks, queues, trees, graphs, and hash tables. Array An array stores elements in an indexed sequence, commonly in contiguous memory. Index-based access is typically fast, while inserting or deleting elements in the middle may require shifting other elements. Linked list A linked list consists of nodes. Each node stores data and one or more links to other nodes.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 2
+    },
+    {
+      "id": 5,
+      "text": "Index-based access is typically fast, while inserting or deleting elements in the middle may require shifting other elements. Linked list A linked list consists of nodes. Each node stores data and one or more links to other nodes. In a singly linked list, each node points to the next node. Accessing an element by position requires traversal from the head. Software Engineering & Computer Science Knowledge Base Page 2",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 2
+    },
+    {
+      "id": 6,
+      "text": "Stack A stack follows Last In, First Out (LIFO). The main operations are push (add an item), pop (remove the top item), and peek (inspect the top item). Queue A queue follows First In, First Out (FIFO). Enqueue adds an item at the rear, while dequeue removes an item from the front. Tree and binary tree A tree is a hierarchical data structure made of nodes connected by edges. A binary tree is a tree in which each node has at most two children, commonly called left and right. Binary search tree A Binary Search Tree (BST) is a binary tree in which values in the left subtree are smaller than the node's value and values in the right subtree are larger, according to the chosen ordering rule. Search, insertion, and deletion depend on the tree's height. Graph A graph consists of vertices (nodes) and edges connecting them. Graphs can be directed or undirected, and weighted or unweighted. They model networks, routes, dependencies, and relationships. Searching and sorting Searching finds a target item in a collection. Linear search checks items one by one. Binary search repeatedly halves the search range and requires sorted data.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 3
+    },
+    {
+      "id": 7,
+      "text": "They model networks, routes, dependencies, and relationships. Searching and sorting Searching finds a target item in a collection. Linear search checks items one by one. Binary search repeatedly halves the search range and requires sorted data. Sorting arranges items in an order; common algorithms include insertion sort, merge sort, quicksort, and heap sort. Big-O notation Big-O notation describes how an algorithm's resource use grows as input size increases. It expresses an upper-bound growth rate and commonly focuses on time or space complexity. Examples include O(1), O(log n), O(n), O(n log n), and O(n²). 5. Database Management Systems What is a database? A database is an organized collection of data. A Database Management System (DBMS) provides tools to define, store, query, update, and protect that data. Relational database A relational database stores data in tables made of rows and columns. Relationships between tables are commonly represented using keys. Primary key and foreign key A primary key uniquely identifies each row in a table. A foreign key is a field or group of fields that references a key in another or the same table, helping represent relationships and enforce referential integrity. SQL Structured Query Language (SQL) is used with relational databases.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 3
+    },
+    {
+      "id": 8,
+      "text": "A foreign key is a field or group of fields that references a key in another or the same table, helping represent relationships and enforce referential integrity. SQL Structured Query Language (SQL) is used with relational databases. Common commands include SELECT to retrieve data, INSERT to add rows, UPDATE to modify rows, and DELETE to remove rows. Database normalization Normalization organizes relational tables to reduce unnecessary duplication and prevent update anomalies. Normal forms provide progressively stronger guidelines for structuring data. Software Engineering & Computer Science Knowledge Base Page 3",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 3
+    },
+    {
+      "id": 9,
+      "text": "ACID properties ACID describes key transaction properties: Atomicity (all or nothing), Consistency (valid rules are preserved), Isolation (concurrent transactions behave safely), and Durability (committed changes persist). 6. Software Engineering What is Software Engineering? Software Engineering is the systematic application of engineering principles to the specification, design, development, testing, deployment, and maintenance of software. Software Development Life Cycle The Software Development Life Cycle (SDLC) is a structured process for building and maintaining software. Common activities include planning, requirements analysis, design, implementation, testing, deployment, and maintenance. The order and repetition of these activities depend on the chosen process model. Requirements engineering Requirements engineering involves discovering, analyzing, documenting, validating, and managing stakeholder needs. Functional requirements describe what a system should do. Non-functional requirements describe qualities or constraints such as performance, security, usability, and reliability. Software design Software design turns requirements into a technical plan. It identifies components, responsibilities, interfaces, data structures, and interactions. Good design aims for clear separation of concerns, low coupling, and high cohesion. Agile development Agile is a family of iterative and incremental approaches that emphasize collaboration, feedback, and adapting to change. Work is commonly delivered in small increments rather than waiting for one large final release. Scrum",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 4
+    },
+    {
+      "id": 10,
+      "text": "Agile development Agile is a family of iterative and incremental approaches that emphasize collaboration, feedback, and adapting to change. Work is commonly delivered in small increments rather than waiting for one large final release. Scrum Scrum is an Agile framework in which a team works in fixed-length Sprints. Common accountabilities include Product Owner, Scrum Master, and Developers. Events include Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective. Version control Version control records changes to files over time and supports collaboration. Git is a distributed version-control system. A repository stores project history; commits record snapshots; branches support parallel work; and merges combine changes. Software maintenance Software maintenance modifies software after delivery. Corrective maintenance fixes defects, adaptive maintenance responds to environmental changes, perfective maintenance improves features or performance, and preventive maintenance reduces future risks. 7. Software Testing and Quality Assurance What is software testing? Software testing evaluates software to find defects and provide information about quality. Testing can reveal failures, but it cannot prove that a complex system has no defects. Verification vs. validation Verification asks whether the product is being built according to specified requirements and design. Validation asks whether the resulting product meets users' actual needs.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 4
+    },
+    {
+      "id": 11,
+      "text": "Verification vs. validation Verification asks whether the product is being built according to specified requirements and design. Validation asks whether the resulting product meets users' actual needs. Software Engineering & Computer Science Knowledge Base Page 4",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 4
+    },
+    {
+      "id": 12,
+      "text": "Unit testing Unit testing checks a small, isolated part of a program, such as a function or class method. It helps identify defects close to where they are introduced. Integration testing Integration testing checks whether combined modules or services work correctly together, especially at their interfaces. System testing System testing evaluates the complete integrated system against its specified requirements. Acceptance testing Acceptance testing checks whether a system is suitable for delivery or use by its intended users or customer. User Acceptance Testing (UAT) is a common form. Black-box vs. white-box testing Black-box testing designs tests from externally visible behavior without relying on internal code structure. White-box testing uses knowledge of internal logic, paths, or structure to design tests. Regression testing Regression testing reruns relevant tests after a change to check that previously working behavior has not been broken. Alpha and beta testing Alpha testing is an early evaluation performed in a controlled setting, often by the organization developing the product. Beta testing involves selected external users trying a pre-release version in more realistic conditions. Neither term is defined solely by whether testing is white-box or black-box. 8. Computer Networks and Cybersecurity What is a computer network?",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 5
+    },
+    {
+      "id": 13,
+      "text": "Beta testing involves selected external users trying a pre-release version in more realistic conditions. Neither term is defined solely by whether testing is white-box or black-box. 8. Computer Networks and Cybersecurity What is a computer network? A computer network is a group of connected devices that communicate and share resources. Networks may be classified by their size, purpose, topology, and communication technology. LAN and WAN A Local Area Network (LAN) connects devices within a limited area such as a home, office, or campus. A Wide Area Network (WAN) connects networks across larger geographic areas. IP address An Internet Protocol (IP) address identifies a network interface for communication using IP. IPv4 uses 32-bit addresses, while IPv6 uses 128-bit addresses. DNS The Domain Name System (DNS) translates human-readable domain names into information such as IP addresses that computers use to locate services. HTTP and HTTPS HTTP is an application-layer protocol used for web communication. HTTPS is HTTP protected by TLS, which provides encryption and helps authenticate the server. Cybersecurity basics Cybersecurity protects systems, networks, and data from unauthorized access, disruption, or damage. Core goals are often described as confidentiality, integrity, and availability (the CIA triad). Authentication vs. authorization",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 5
+    },
+    {
+      "id": 14,
+      "text": "Cybersecurity basics Cybersecurity protects systems, networks, and data from unauthorized access, disruption, or damage. Core goals are often described as confidentiality, integrity, and availability (the CIA triad). Authentication vs. authorization Authentication verifies who or what an entity is. Authorization determines what an authenticated entity is permitted to access or do. Software Engineering & Computer Science Knowledge Base Page 5",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 5
+    },
+    {
+      "id": 15,
+      "text": "Safe security practices Use unique passwords, a password manager, multi-factor authentication, timely software updates, backups, and caution with unexpected links or attachments. Only test security on systems where you have explicit permission. 9. Artificial Intelligence and Machine Learning What is Artificial Intelligence? Artificial Intelligence (AI) is a broad field concerned with building systems that perform tasks commonly associated with human intelligence, such as understanding language, recognizing patterns, planning, and making predictions. What is Machine Learning? Machine Learning (ML) is a branch of AI in which models learn patterns from data to make predictions or decisions, rather than relying only on explicitly written rules. Supervised learning Supervised learning trains a model using examples that include input data and known target labels or values. Classification predicts categories; regression predicts numerical values. Unsupervised learning Unsupervised learning finds structure in data without supplied target labels. Clustering and dimensionality reduction are common examples. Overfitting and underfitting Overfitting occurs when a model learns training data too specifically and performs poorly on new data. Underfitting occurs when a model is too simple or insufficiently trained to capture important patterns. Training, validation, and test data Training data is used to fit a model.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 6
+    },
+    {
+      "id": 16,
+      "text": "Underfitting occurs when a model is too simple or insufficiently trained to capture important patterns. Training, validation, and test data Training data is used to fit a model. Validation data supports model selection and tuning. Test data is held back to estimate performance on unseen examples. Data leakage occurs when information from outside the permitted training process improperly influences model development. Generative AI and hallucinations Generative AI creates content such as text, images, or code. A hallucination is an output that sounds plausible but is incorrect or unsupported. Important outputs should be checked against reliable sources. 10. Cloud Computing, APIs, and Web Services What is cloud computing? Cloud computing provides computing resources such as servers, storage, databases, and software over a network, commonly with on-demand access and usage-based pricing. IaaS, PaaS, and SaaS Infrastructure as a Service (IaaS) provides virtualized computing infrastructure. Platform as a Service (PaaS) provides a managed environment for building and deploying applications. Software as a Service (SaaS) provides complete applications to end users. What is an API? An Application Programming Interface (API) defines how software components communicate. It specifies available operations, inputs, outputs, and rules for interaction. REST API",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 6
+    },
+    {
+      "id": 17,
+      "text": "Software as a Service (SaaS) provides complete applications to end users. What is an API? An Application Programming Interface (API) defines how software components communicate. It specifies available operations, inputs, outputs, and rules for interaction. REST API A REST-style API commonly exposes resources through URLs and uses HTTP methods such as GET, POST, PUT, PATCH, and DELETE. A well-designed API documents request formats, responses, errors, and authentication. Software Engineering & Computer Science Knowledge Base Page 6",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 6
+    },
+    {
+      "id": 18,
+      "text": "JSON JavaScript Object Notation (JSON) is a lightweight text format for exchanging structured data. It represents objects as key-value pairs and supports arrays, strings, numbers, Booleans, and null. 11. RAG and AI Document Assistants What is Retrieval-Augmented Generation? Retrieval-Augmented Generation (RAG) combines information retrieval with text generation. A system retrieves relevant passages from a knowledge source and provides them as context to a language model when generating an answer. Why use RAG? RAG can ground answers in a selected document collection, make private or domain-specific information available to a model, and provide source passages for checking. It does not guarantee correctness; retrieval and generated answers still need evaluation. Document ingestion pipeline A typical ingestion pipeline loads documents, extracts text, cleans it, splits it into chunks, creates embeddings, and stores vectors with metadata in a searchable index. What is chunking? Chunking divides long documents into smaller text segments. Chunks should be large enough to preserve meaning but small enough to retrieve relevant information precisely. Headings and semantic boundaries can improve chunk quality. What is an embedding? An embedding is a numerical vector representation of text or another item.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 7
+    },
+    {
+      "id": 19,
+      "text": "Chunks should be large enough to preserve meaning but small enough to retrieve relevant information precisely. Headings and semantic boundaries can improve chunk quality. What is an embedding? An embedding is a numerical vector representation of text or another item. Similar meanings often map to nearby vectors in an embedding space, allowing semantic similarity search. Vector database A vector database or vector index stores embeddings and supports similarity search. Metadata filters can restrict retrieval by document, topic, page, or access level. RAG answer generation At question time, the system embeds the user's query, retrieves relevant chunks, optionally reranks them, and supplies selected context to the language model. The prompt should instruct the model to answer from the supplied evidence and say when the evidence is insufficient. How to reduce unsupported answers Use reliable source documents, preserve metadata, retrieve enough relevant context without overwhelming the prompt, set clear grounding instructions, show citations or source names, and test with questions whose answers are absent from the collection. RAG evaluation Evaluate retrieval and generation separately. Retrieval checks whether useful evidence appears among the returned passages. Generation checks factual correctness, completeness, relevance, citation accuracy, and whether the system appropriately abstains when evidence is missing.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 7
+    },
+    {
+      "id": 20,
+      "text": "RAG evaluation Evaluate retrieval and generation separately. Retrieval checks whether useful evidence appears among the returned passages. Generation checks factual correctness, completeness, relevance, citation accuracy, and whether the system appropriately abstains when evidence is missing. 12. Common Glossary Abstraction Showing essential behavior while hiding implementation details. Algorithm A finite sequence of steps for solving a problem. Software Engineering & Computer Science Knowledge Base Page 7",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 7
+    },
+    {
+      "id": 21,
+      "text": "API A defined interface through which software components communicate. Bug / defect A flaw in software that can cause incorrect or unexpected behavior. Database An organized collection of data managed for access and updates. Debugging The process of locating, understanding, and correcting the cause of a defect. Framework A reusable structure that provides conventions and components for building software. IDE An Integrated Development Environment combines tools such as a code editor, build tools, and debugger. Latency The delay between an action or request and the corresponding response. Repository A storage location for project files and, in version control, their change history. Scalability The ability of a system to handle increased workload by adding or using resources. Technical debt Future cost created by choosing a shortcut or suboptimal implementation now. Throughput The amount of work or number of operations completed in a given period. 13. Frequently Asked Questions What should I learn first to become a software developer? Start with programming fundamentals, problem solving, data structures, and version control. Then build small projects, learn testing and databases, and gradually study software design and deployment. Is C++ different from Python? Yes.",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 8
+    },
+    {
+      "id": 22,
+      "text": "Start with programming fundamentals, problem solving, data structures, and version control. Then build small projects, learn testing and databases, and gradually study software design and deployment. Is C++ different from Python? Yes. C++ is a compiled, statically typed language that offers detailed control over memory and performance. Python is a high-level, dynamically typed language known for concise syntax and a broad ecosystem. Both can be used for many kinds of software. Why are data structures important? Data structures affect how efficiently software stores, retrieves, and updates information. Choosing an appropriate structure can improve performance and simplify code. Does passing tests prove software is correct? No. Tests provide evidence about the cases they cover. Untested cases, environment differences, and unexpected interactions can still reveal defects. Can RAG eliminate AI hallucinations? No. RAG can provide relevant evidence and reduce unsupported responses, but retrieval may miss important information and a model may still misinterpret or misstate retrieved content. Software Engineering & Computer Science Knowledge Base Page 8",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 8
+    },
+    {
+      "id": 23,
+      "text": "What should an AI document assistant do when the answer is not in its documents? It should clearly say that the available documents do not contain enough information, rather than inventing an answer. It may suggest which document or detail would be needed. Software Engineering & Computer Science Knowledge Base Page 9",
+      "source": "Software_Engineering_Computer_Science_Knowledge_Base.pdf",
+      "page": 9
+    }
+  ]
+}
